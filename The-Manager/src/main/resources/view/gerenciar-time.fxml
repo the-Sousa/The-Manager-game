@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.GerenciarTimeController" stylesheets="@app.css">
+    <left>
+        <VBox spacing="18" prefWidth="265" style="-fx-background-color: white; -fx-border-color: transparent #dce6df transparent transparent;">
+            <padding><Insets top="30" right="22" bottom="24" left="22"/></padding>
+            <Label text="MEU TIME" styleClass="section-title"/>
+            <Label fx:id="nome" wrapText="true" style="-fx-font-size: 21px; -fx-font-weight: 900; -fx-text-fill: #173d2b;"/>
+            <GridPane hgap="8" vgap="8">
+                <columnConstraints>
+                    <ColumnConstraints percentWidth="33.33"/>
+                    <ColumnConstraints percentWidth="33.33"/>
+                    <ColumnConstraints percentWidth="33.34"/>
+                </columnConstraints>
+                <VBox styleClass="stat-card" GridPane.columnIndex="0">
+                    <Label text="ATA" styleClass="stat-label"/>
+                    <Label fx:id="ata" text="0" styleClass="stat-value"/>
+                </VBox>
+                <VBox styleClass="stat-card" GridPane.columnIndex="1">
+                    <Label text="MEI" styleClass="stat-label"/>
+                    <Label fx:id="mei" text="0" styleClass="stat-value"/>
+                </VBox>
+                <VBox styleClass="stat-card" GridPane.columnIndex="2">
+                    <Label text="DEF" styleClass="stat-label"/>
+                    <Label fx:id="def" text="0" styleClass="stat-value"/>
+                </VBox>
+            </GridPane>
+            <Separator/>
+            <Label text="DESENVOLVIMENTO" styleClass="section-title"/>
+            <Button fx:id="btnTreinar" text="TREINAR ELENCO" onAction="#treinar" maxWidth="Infinity"/>
+            <Label fx:id="treinos" wrapText="true" styleClass="page-subtitle"/>
+            <Region VBox.vgrow="ALWAYS"/>
+            <Button text="VOLTAR AO CHAVEAMENTO" onAction="#chaveamento" maxWidth="Infinity" styleClass="secondary"/>
+            <Button text="DISPUTAR PARTIDA" onAction="#disputar" maxWidth="Infinity"/>
+        </VBox>
+    </left>
+    <center>
+        <VBox alignment="CENTER" spacing="14">
+            <padding><Insets top="22" right="24" bottom="22" left="24"/></padding>
+            <Label text="ESCALAÇÃO 4-3-3" styleClass="page-title"/>
+            <Label text="Selecione seus treinamentos e acompanhe as médias dos jogadores." styleClass="page-subtitle"/>
+            <StackPane fx:id="campoContainer" prefWidth="900" prefHeight="540" maxWidth="1100" maxHeight="620">
+                <ImageView fitWidth="900" fitHeight="540" preserveRatio="false">
+                    <image><Image url="@../images/campoFutebol.jpg"/></image>
+                </ImageView>
+                <HBox fx:id="formacao" alignment="CENTER" spacing="28" maxWidth="850" maxHeight="500"/>
+            </StackPane>
+        </VBox>
+    </center>
+</BorderPane>

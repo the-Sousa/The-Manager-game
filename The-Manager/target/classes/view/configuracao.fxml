@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<StackPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="controller.ConfiguracaoController" stylesheets="@app.css"
+           style="-fx-background-color: #f3f6f4;">
+    <VBox alignment="CENTER" spacing="18" prefWidth="520" maxWidth="520" maxHeight="-Infinity" StackPane.alignment="CENTER" styleClass="card">
+        <padding><Insets top="34" right="42" bottom="34" left="42"/></padding>
+        <Label text="CONFIGURE SEU CAMPEONATO" styleClass="page-title"/>
+        <Label text="Defina a identidade do seu time e escolha a fase inicial." styleClass="page-subtitle" wrapText="true"/>
+        <GridPane hgap="14" vgap="14" maxWidth="430">
+            <columnConstraints>
+                <ColumnConstraints minWidth="110"/>
+                <ColumnConstraints hgrow="ALWAYS"/>
+            </columnConstraints>
+            <Label text="Nome do time:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="nomeTime" promptText="Ex.: Atlético do Vale" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+            <Label text="Sigla:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextField fx:id="siglaTime" promptText="3 letras" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+            <Label text="Fase inicial:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <ComboBox fx:id="modo" prefWidth="220" maxWidth="Infinity" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+        </GridPane>
+        <Label fx:id="erro" wrapText="true" style="-fx-text-fill: #b33a32;"/>
+        <HBox alignment="CENTER" spacing="12">
+            <Button text="VOLTAR" onAction="#voltar" styleClass="secondary"/>
+            <Button text="CRIAR CAMPEONATO" onAction="#confirmar"/>
+        </HBox>
+    </VBox>
+</StackPane>

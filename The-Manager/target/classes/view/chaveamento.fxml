@@ -1,0 +1,104 @@
+
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane
+        xmlns="http://javafx.com/javafx/21"
+        xmlns:fx="http://javafx.com/fxml/1"
+        fx:controller="controller.ChaveamentoController"
+        prefWidth="1600"
+        prefHeight="850"
+        style="-fx-background-color: white;">
+
+    <!-- CABEÇALHO -->
+
+    <top>
+        <VBox spacing="7"
+              style="-fx-background-color: white;">
+
+            <padding>
+                <Insets top="12" right="22" bottom="12" left="22"/>
+            </padding>
+
+            <Label fx:id="titulo"
+                   text="CHAVEAMENTO"
+                   style="-fx-font-size: 25px;
+                          -fx-font-weight: bold;
+                          -fx-text-fill: #153c2c;"/>
+
+            <Label fx:id="subtitulo"
+                   text="Acompanhe todos os confrontos do campeonato e seus resultados."
+                   style="-fx-font-size: 13px;
+                          -fx-text-fill: #718078;"/>
+
+        </VBox>
+    </top>
+
+    <!-- ÁREA DO CHAVEAMENTO -->
+
+    <center>
+        <ScrollPane
+                fitToWidth="false"
+                fitToHeight="false"
+                pannable="true"
+                hbarPolicy="AS_NEEDED"
+                vbarPolicy="AS_NEEDED"
+                style="-fx-background-color: #f2f6f3;
+                       -fx-background: #f2f6f3;">
+
+            <content>
+
+                <Pane fx:id="bracketPane"
+                      prefWidth="1600"
+                      minWidth="1600"
+                      prefHeight="740"
+                      minHeight="740"
+                      style="-fx-background-color: #f2f6f3;"/>
+
+            </content>
+
+        </ScrollPane>
+    </center>
+
+    <!-- RODAPÉ -->
+
+    <bottom>
+        <HBox alignment="CENTER"
+              spacing="12"
+              style="-fx-background-color: white;">
+
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15"/>
+            </padding>
+
+            <Button fx:id="gerenciar"
+                    text="GERENCIAR TIME"
+                    onAction="#gerenciarTime"
+                    prefHeight="42"
+                    style="-fx-background-color: #197447;
+                           -fx-text-fill: white;
+                           -fx-font-weight: bold;
+                           -fx-background-radius: 9;
+                           -fx-padding: 0 20 0 20;"/>
+
+            <Button text="SAIR"
+                    onAction="#sair"
+                    prefHeight="42"
+                    style="-fx-background-color: #e7efea;
+                           -fx-text-fill: #17643f;
+                           -fx-font-weight: bold;
+                           -fx-background-radius: 9;
+                           -fx-padding: 0 20 0 20;"/>
+
+        </HBox>
+    </bottom>
+
+</BorderPane>

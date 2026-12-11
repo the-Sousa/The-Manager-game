@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.PartidaController" stylesheets="@app.css">
+    <top>
+        <HBox alignment="CENTER" spacing="28" styleClass="scoreboard">
+            <Label fx:id="placar" text="ABC   0 x 0   XYZ" styleClass="score-team"/>
+            <Label fx:id="minuto" text="00'" styleClass="minute-pill"/>
+        </HBox>
+    </top>
+    <center>
+        <StackPane fx:id="campo" prefWidth="1100" prefHeight="650">
+            <ImageView fitWidth="1100" fitHeight="650" preserveRatio="false">
+                <image><Image url="@../images/campoFutebol.jpg"/></image>
+            </ImageView>
+            <VBox alignment="CENTER" maxWidth="760" maxHeight="210" translateY="90" styleClass="narration-box">
+                <padding><Insets top="24" right="36" bottom="24" left="36"/></padding>
+                <Label text="NARRAÇÃO DA PARTIDA" style="-fx-font-size: 10px; -fx-font-weight: 900; -fx-text-fill: #7a8a7f;"/>
+                <Label fx:id="narracao" text="A partida está prestes a começar..." wrapText="true"
+                       maxWidth="690" minHeight="85" alignment="CENTER" styleClass="narration-text"/>
+            </VBox>
+        </StackPane>
+    </center>
+    <bottom>
+        <HBox alignment="CENTER" style="-fx-background-color: white; -fx-border-color: #dce6df transparent transparent transparent;">
+            <padding><Insets top="12" right="20" bottom="14" left="20"/></padding>
+            <Button fx:id="voltar" text="VOLTAR AO CHAVEAMENTO" onAction="#voltar" disable="true"/>
+        </HBox>
+    </bottom>
+</BorderPane>

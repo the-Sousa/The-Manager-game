@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.TelaInicialController" alignment="CENTER" spacing="20"
+      stylesheets="@app.css" style="-fx-background-color: linear-gradient(to bottom right, #edf4ef, #dce9df);">
+    <padding><Insets top="55" right="45" bottom="55" left="45"/></padding>
+
+    <Label text="The Manager" style="-fx-font-size: 38px; -fx-font-weight: 900; -fx-text-fill: #173d2b;"/>
+    <Label text="Monte seu elenco. Entre em campo. Conquiste o título." styleClass="page-subtitle"/>
+    <Region prefHeight="12"/>
+    <Button text="JOGAR" onAction="#jogar" prefWidth="240" prefHeight="46"/>
+    <Button text="SAIR" onAction="#sair" prefWidth="240" styleClass="secondary"/>
+</VBox>
